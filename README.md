@@ -22,7 +22,7 @@ Sign-up and sign-in with bcrypt-hashed passwords and a JWT in an HTTP-only cooki
 1. Install Node.js 22 or newer.
 2. In this folder, run `npm install`.
 3. Copy .env.example to .env and put a long random secret in it (the guide, Step 2).
-4. Run `npm run dev` and open http://localhost:3000.
+4. Run `npm run dev` .
 5. To delete every account and goal, stop the server and run `npm run reset`.
 
 ## API
